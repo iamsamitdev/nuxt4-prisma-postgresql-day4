@@ -4,6 +4,12 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   css: ['./app/assets/css/main.css'],
+  // nitro: {
+  //   preset: 'vercel'
+  // },
+  // routeRules: {
+  //   '/**': { ssr: true }
+  // },
   modules: [
     '@nuxt/ui',
     ['nuxt-i18n-micro', {
